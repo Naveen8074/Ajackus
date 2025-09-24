@@ -1,0 +1,48 @@
+.un-ordered-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.list-item{
+    width: 25%;
+    list-style: none;
+    margin-top: 10px;
+    margin-left: 10px;
+    border-radius: 15px;
+    text-align: start;
+    padding: 15px;
+    background-color: #ffff;
+    transition: transform 180ms ease;
+}
+
+.list-item:hover{
+    transform: scale(1.02);
+}
+
+.editButton{
+    border-radius: 5px;
+    border: none;
+    width: 45px;
+    background-color: blue;
+    padding: 7px;
+    color: white;
+    font-weight: bold;
+    transition: transform 180ms ease;
+}
+.editButton:hover{
+    transform: scale(1.06);
+}
+.deleteButton{
+    border-radius: 5px;
+    border: none;
+    background-color: red;
+    padding: 7px;
+    color: white;
+    font-weight: bold;
+    margin-left: 20px;
+    transition: transform 180ms ease;
+}
+.deleteButton:hover{
+    transform: scale(1.06);
+}
